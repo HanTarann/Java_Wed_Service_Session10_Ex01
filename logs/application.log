@@ -1,0 +1,19 @@
+2026-05-26T07:48:08.912+07:00  INFO 22720 --- [Session10_Ex01] [restartedMain] ra.edu.Session10Ex01Application          : Starting Session10Ex01Application using Java 17.0.16 with PID 22720 (C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session10\Session10_Ex01\build\classes\java\main started by Admin in C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session10\Session10_Ex01)
+2026-05-26T07:48:08.921+07:00  INFO 22720 --- [Session10_Ex01] [restartedMain] ra.edu.Session10Ex01Application          : No active profile set, falling back to 1 default profile: "default"
+2026-05-26T07:48:10.358+07:00  INFO 22720 --- [Session10_Ex01] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-26T07:48:10.359+07:00  INFO 22720 --- [Session10_Ex01] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-26T07:48:11.211+07:00  INFO 22720 --- [Session10_Ex01] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-26T07:48:11.788+07:00  INFO 22720 --- [Session10_Ex01] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4ffa7a49
+2026-05-26T07:48:11.798+07:00  INFO 22720 --- [Session10_Ex01] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-26T07:48:11.886+07:00  WARN 22720 --- [Session10_Ex01] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-26T07:48:13.205+07:00  WARN 22720 --- [Session10_Ex01] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-26T07:48:13.539+07:00  INFO 22720 --- [Session10_Ex01] [restartedMain] ra.edu.Session10Ex01Application          : Started Session10Ex01Application in 5.21 seconds (process running for 6.742)
+2026-05-26T07:48:48.421+07:00  INFO 22720 --- [Session10_Ex01] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-26T07:48:48.987+07:00  INFO 22720 --- [Session10_Ex01] [http-nio-8080-exec-2] ra.edu.controller.CartController         : Nhận request thêm giỏ hàng
+2026-05-26T07:48:48.991+07:00  INFO 22720 --- [Session10_Ex01] [http-nio-8080-exec-2] ra.edu.service.impl.CartServiceImpl      : Thêm sản phẩm vào giỏ hàng: userId=U01, productId=P123, quantity=2
+2026-05-26T07:48:50.557+07:00  INFO 22720 --- [Session10_Ex01] [http-nio-8080-exec-2] ra.edu.service.impl.CartServiceImpl      : Tạo mới sản phẩm trong giỏ hàng
+2026-05-26T07:48:50.821+07:00  INFO 22720 --- [Session10_Ex01] [http-nio-8080-exec-2] ra.edu.service.impl.CartServiceImpl      : Thêm vào giỏ hàng thành công: id=1
+2026-05-26T07:49:12.920+07:00  INFO 22720 --- [Session10_Ex01] [http-nio-8080-exec-3] ra.edu.controller.CartController         : Request lấy giỏ hàng userId=U01
+2026-05-26T07:49:12.920+07:00  INFO 22720 --- [Session10_Ex01] [http-nio-8080-exec-3] ra.edu.service.impl.CartServiceImpl      : Lấy danh sách giỏ hàng của userId=U01
+2026-05-26T07:49:22.493+07:00  INFO 22720 --- [Session10_Ex01] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-26T07:49:22.504+07:00  INFO 22720 --- [Session10_Ex01] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
